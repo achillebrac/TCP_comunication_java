@@ -47,6 +47,8 @@ public class Server {
         try {
             InputStream inputStream = clientSocket.getInputStream();
             BufferedReader br = new BufferedReader(new InputStreamReader((inputStream)));
+            String testo = br.readLine();
+            System.out.println(testo);
         } catch (IOException e) {
 
         }

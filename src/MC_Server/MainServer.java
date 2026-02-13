@@ -8,5 +8,11 @@ public class MainServer{
         server.attendi();
         server.leggi();
         server.scrivi();
+        int i=0;
+        while( i < 2) {
+            server.leggi();
+            server.scrivi();
+            i++;
+        }
     }
 }
