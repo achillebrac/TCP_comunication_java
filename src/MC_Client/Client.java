@@ -2,7 +2,7 @@ package MC_Client;
 
 import java.io.*;
 import java.net.Socket;
-
+// classe client
 public class Client {
     private String nome;
     private String colore;

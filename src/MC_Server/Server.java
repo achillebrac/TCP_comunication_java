@@ -7,7 +7,7 @@ import java.io.InputStreamReader;
 import java.net.BindException;
 import java.net.ServerSocket;
 import java.net.Socket;
-
+// classe server
 public class Server {
     protected ServerSocket serverSocket;
 
